@@ -72,6 +72,8 @@
 
 [Machine Vision Course |MIT Open Courseware ](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-801-machine-vision-fall-2004/)
 
+[BotsTest](https://botstest.com/) has a [robot sensor calibration guide](https://botstest.com/roadmaps/build/robot-sensors-calibration/) for aligning camera and sensor geometry, checking timing, and documenting measurements.
+
 [Computer Vision Training Courses | NobleProg](https://www.nobleprog.com/computer-vision-training)
 
 [Visual Computing Graduate Program | Stanford Online](https://online.stanford.edu/programs/visual-computing-graduate-program)
